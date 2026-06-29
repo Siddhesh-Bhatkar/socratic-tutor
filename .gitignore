@@ -1,0 +1,12 @@
+env/
+*.db
+__pycache__/
+.env
+conversations.db
+.DS_Store
+*.pyc
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
